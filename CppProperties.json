@@ -1,0 +1,38 @@
+{
+  "configurations": [
+    {
+      "name": "Debug",
+      "intelliSenseMode": "linux-gcc-x64",
+      "compilers": {
+        "c": {
+          "path": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+          "standard": "c2x"
+        }
+      },
+      "compilerSwitches": "-std=c2x",
+      "includePath": [
+        "${workspaceRoot}\\**",
+        "${env.VULKAN_SDK}\\Include"
+      ],
+      "defines": [ "DEBUG" ],
+      "undefines": [ "linux", "__linux", "__linux__", "__gnu_linux__", "unix", "__unix", "__unix__", "__ELF__" ]
+    },
+    {
+      "name": "Release",
+      "intelliSenseMode": "linux-gcc-x64",
+      "compilers": {
+        "c": {
+          "path": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+          "standard": "c2x"
+        }
+      },
+      "compilerSwitches": "-std=c2x",
+      "includePath": [
+        "${workspaceRoot}\\**",
+        "${env.VULKAN_SDK}\\Include"
+      ],
+      "defines": [ "NDEBUG" ],
+      "undefines": [ "linux", "__linux", "__linux__", "__gnu_linux__", "unix", "__unix", "__unix__", "__ELF__" ]
+    }
+  ]
+}
