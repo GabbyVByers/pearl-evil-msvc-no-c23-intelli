@@ -1,0 +1,62 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "Clean",
+      "appliesTo": "makefile",
+      "type": "launch",
+      "command": "make",
+      "args": [ "clean" ],
+      "workingDirectory": "${workspaceRoot}"
+    },
+    {
+      "taskLabel": "Debug Build",
+      "appliesTo": "makefile",
+      "type": "launch",
+      "command": "make",
+      "args": [ "build", "debug" ],
+      "workingDirectory": "${workspaceRoot}"
+    },
+    {
+      "taskLabel": "Debug Run",
+      "appliesTo": "makefile",
+      "type": "launch",
+      "command": "${env.COMSPEC}",
+      "args": [ "powershell -NoProfile Start-Process cmd '/k make run debug'" ],
+      "workingDirectory": "${workspaceRoot}"
+    },
+    {
+      "taskLabel": "Debug Start",
+      "appliesTo": "makefile",
+      "type": "launch",
+      "command": "${env.COMSPEC}",
+      "args": [ "powershell -NoProfile Start-Process cmd '/k make start debug'" ],
+      "workingDirectory": "${workspaceRoot}"
+    },
+    {
+      "taskLabel": "Release Build",
+      "appliesTo": "makefile",
+      "type": "launch",
+      "command": "make",
+      "args": [ "build", "release" ],
+      "workingDirectory": "${workspaceRoot}"
+    },
+    {
+      "taskLabel": "Release Run",
+      "appliesTo": "makefile",
+      "type": "launch",
+      "command": "${env.COMSPEC}",
+      "args": [ "powershell -NoProfile Start-Process cmd '/k make run release'" ],
+      "workingDirectory": "${workspaceRoot}"
+    },
+    {
+      "taskLabel": "Release Start",
+      "appliesTo": "makefile",
+      "type": "launch",
+      "command": "${env.COMSPEC}",
+      "args": [ "powershell -NoProfile Start-Process cmd '/k make start release'" ],
+      "workingDirectory": "${workspaceRoot}"
+    }
+  ]
+}
+
